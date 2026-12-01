@@ -1,4 +1,8 @@
-# Brewery Waitlist
+<img width="1518" height="1299" alt="Screenshot 2026-11-30 192011" src="https://github.com/user-attachments/assets/6ac1680c-97f1-486d-9d59-38c21e01f747" />
+
+
+
+# [Brewery Waitlist](https://brewery-waitlist.netlify.app/)
 
 - A single-page React app built with Vite using CoPilot.
 - Uses real brewery data from the Open Brewery DB API. (https://www.openbrewerydb.org/documentation)
