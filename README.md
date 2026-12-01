@@ -1,4 +1,4 @@
-<img width="1143" height="1416" alt="screencapture-brewery-waitlist-netlify-app-2026-11-30-19_53_13" src="https://github.com/user-attachments/assets/b6ef909c-94c1-4726-896a-05dc5a75ed18" />
+![image](https://i.postimg.cc/B6xz3w5Z/screencapture-brewery-waitlist-netlify-app-2026-11-30-19-53-13.png)
 
 
 # [Brewery Waitlist](https://brewery-waitlist.netlify.app/)
