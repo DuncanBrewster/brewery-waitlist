@@ -4,7 +4,7 @@
 
 # [Brewery Waitlist](https://brewery-waitlist.netlify.app/)
 
-- A single-page React app built with Vite using CoPilot.
+- A single-page React app built with Vite using CoPilot AI.
 - Uses real brewery data from the Open Brewery DB API. (https://www.openbrewerydb.org/documentation)
 - Manages client-side waitlist state in React and persists it locally using localStorage.
 - Uses SCSS for styling.
