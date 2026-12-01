@@ -1,5 +1,6 @@
 <img width="1518" height="1299" alt="Screenshot 2026-11-30 192011" src="https://github.com/user-attachments/assets/6ac1680c-97f1-486d-9d59-38c21e01f747" />
 
+<img width="812" height="1057" alt="Screenshot 2026-11-30 195156" src="https://github.com/user-attachments/assets/777cea25-0348-4d34-aa32-77f074df7d2a" />
 
 
 # [Brewery Waitlist](https://brewery-waitlist.netlify.app/)
